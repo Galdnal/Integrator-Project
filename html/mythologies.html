@@ -15,16 +15,22 @@
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/mythologies.css" />
 
-      </head>
+    <link rel="stylesheet" href="../css/catalogo.css" />
+    <script src="../js/site.js" defer></script>
+  </head>
 
   <body>
-
     <header>
-      <nav>
-        <!-- checkbox escondido: marcado = menu aberto -->
-        <input type="checkbox" id="menu-check" class="menu-check" />
-        <label for="menu-check" class="menu-toggle">☰</label>
-        <ul>
+      <nav aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          ☰ Menu
+        </button>
+        <ul id="menu-principal">
           <li><a href="home.html">Inicial</a></li>
           <li><a href="conection.html">Conexão</a></li>
           <li><a href="concepts.html">Conceitos</a></li>
@@ -54,87 +60,153 @@
       </p>
     </section>
 
-    <hr class="linha-amarela" />
+    <main class="borda-superior" id="catalogo">
+      <div class="catalogo-topo">
+        <h2>Explore as tradições</h2>
+        <label class="filtro" hidden
+          >Filtrar por região
+          <select id="regiao">
+            <option value="">Todas as regiões</option>
+            <option>Américas</option>
+            <option>Europa</option>
+            <option>Oceania</option>
+            <option>África</option>
+            <option>Ártico</option>
+            <option>Ásia</option>
+          </select></label
+        >
+      </div>
+      <ul class="tradicoes">
+        <li data-regiao="Europa">
+          <a class="card" href="grecia.html">
+            <img
+              class="capa-templo"
+              src="../src/catalogo/grecia.webp"
+              alt="Gravura de uma estátua de Zeus em seu templo"
+              width="330"
+              height="269"
+            />
+            <div class="greek-text">
+              <h3>Mitologia Grega</h3>
+              <p>
+                Deuses primordiais, titãs e os deuses do Olimpo — a mitologia
+                que moldou boa parte da cultura ocidental.
+              </p>
+            </div>
+          </a>
+        </li>
 
-    <main>
-      <h2>Diferentes Mitologias</h2>
+        <li data-regiao="Américas">
+          <a class="card" href="maia.html">
+            <img
+              class="capa-mascara"
+              src="../src/catalogo/maias.webp"
+              alt="Máscara maia esculpida"
+              width="699"
+              height="900"
+            />
+            <div class="greek-text">
+              <h3>Povos Maias</h3>
+              <p>
+                Uma das grandes civilizações da Mesoamérica: cidades
+                monumentais, escrita própria e conhecimentos avançados de
+                astronomia.
+              </p>
+            </div>
+          </a>
+        </li>
 
-      <a class="card" href="grecia.html">
-        <img src="../src/Rectangle 54-1.svg" alt="Mitologia Grega" />
-        <div class="greek-text">
-          <h3>Mitologia Grega</h3>
-          <p>
-            Deuses primordiais, titãs e os deuses do Olimpo — a mitologia que
-            moldou boa parte da cultura ocidental.
-          </p>
-        </div>
-      </a>
+        <li data-regiao="África">
+          <a class="card" href="iorubas.html">
+            <img
+              class="capa-escultura"
+              src="../src/catalogo/iorubas.webp"
+              alt="Escultura iorubá de figura em pé"
+              width="303"
+              height="439"
+            />
+            <div class="greek-text">
+              <h3>Povos Iorubás</h3>
+              <p>
+                Tradição da África Ocidental com influência profunda na cultura
+                brasileira, dos orixás à língua do dia a dia.
+              </p>
+            </div>
+          </a>
+        </li>
 
-      <a class="card" href="maia.html">
-        <img src="../src/mascara_maia.svg" alt="Povos Maias" />
-        <div class="greek-text">
-          <h3>Povos Maias</h3>
-          <p>
-            Uma das grandes civilizações da Mesoamérica: cidades monumentais,
-            escrita própria e conhecimentos avançados de astronomia.
-          </p>
-        </div>
-      </a>
+        <li data-regiao="Américas">
+          <a class="card" href="inca.html">
+            <img
+              class="capa-inca"
+              src="../src/catalogo/incas.webp"
+              alt="Representação de uma figura inca em um medalhão"
+              width="250"
+              height="269"
+            />
+            <div class="greek-text">
+              <h3>Povo Inca</h3>
+              <p>
+                O maior império da América pré-colombiana, conhecido por sua
+                organização social e arquitetura em pedra.
+              </p>
+            </div>
+          </a>
+        </li>
 
-      <a class="card" href="iorubas.html">
-        <img src="../src/Rectangle 118.svg" alt="Povos Iorubás" />
-        <div class="greek-text">
-          <h3>Povos Iorubás</h3>
-          <p>
-            Tradição da África Ocidental com influência profunda na cultura
-            brasileira, dos orixás à língua do dia a dia.
-          </p>
-        </div>
-      </a>
+        <li data-regiao="Ásia">
+          <a class="card" href="xintoismo.html">
+            <img
+              src="../src/catalogo/xintoismo.webp"
+              alt="Portal torii vermelho junto à água"
+              width="547"
+              height="365"
+            />
+            <div class="greek-text">
+              <h3>Xintoísmo</h3>
+              <p>
+                A espiritualidade tradicional do Japão, centrada na harmonia
+                entre os kami e a natureza.
+              </p>
+            </div>
+          </a>
+        </li>
 
-      <a class="card" href="inca.html">
-        <img src="../src/povo_inca.svg" alt="Povo Inca" />
-        <div class="greek-text">
-          <h3>Povo Inca</h3>
-          <p>
-            O maior império da América pré-colombiana, conhecido por sua
-            organização social e arquitetura em pedra.
-          </p>
-        </div>
-      </a>
+        <li data-regiao="Oceania">
+          <a class="card" href="maori.html">
+            <img
+              src="../src/catalogo/maori.webp"
+              alt="Fachada esculpida de uma casa de reunião māori"
+              width="638"
+              height="480"
+            />
+            <div class="greek-text">
+              <h3>Povo Māori</h3>
+              <p>
+                Os indígenas polinésios da Nova Zelândia, com cultura
+                fundamentada na conexão espiritual entre todos os seres vivos.
+              </p>
+            </div>
+          </a>
+        </li>
 
-      <a class="card" href="xintoismo.html">
-        <img src="../src/xintoismo.svg" alt="Xintoísmo" />
-        <div class="greek-text">
-          <h3>Xintoísmo</h3>
-          <p>
-            A espiritualidade tradicional do Japão, centrada na harmonia entre
-            os kami e a natureza.
-          </p>
-        </div>
-      </a>
-
-      <a class="card" href="maori.html">
-        <img src="../src/wharenui.svg" alt="Povo Māori" />
-        <div class="greek-text">
-          <h3>Povo Māori</h3>
-          <p>
-            Os indígenas polinésios da Nova Zelândia, com cultura fundamentada
-            na conexão espiritual entre todos os seres vivos.
-          </p>
-        </div>
-      </a>
-
-      <a class="card" href="inuit.html">
-        <img src="../src/Rectangle 51-1.svg" alt="Povos Inuit" />
-        <div class="greek-text">
-          <h3>Povos Inuit</h3>
-          <p>
-            Povos indígenas do Ártico, com culturas diversas, conhecimentos
-            ambientais e tradições transmitidas entre gerações.
-          </p>
-        </div>
-      </a>
+        <li data-regiao="Ártico">
+          <a class="card" href="inuit.html">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/9/90/Edward_S._Curtis_Collection_People_005.jpg"
+              alt="Retrato de uma família Iñupiat em Noatak, no Alasca"
+              data-inuit-photo
+            />
+            <div class="greek-text">
+              <h3>Povos Inuit</h3>
+              <p>
+                Povos indígenas do Ártico, com culturas diversas, conhecimentos
+                ambientais e tradições transmitidas entre gerações.
+              </p>
+            </div>
+          </a>
+        </li>
+      </ul>
     </main>
 
     <footer>
@@ -145,16 +217,23 @@
         mitológico.
       </p>
 
-      <a
-        href="https://www.instagram.com/sagradoemitosepe/"
-        target="_blank">
-        <img src="../src/instagram.svg" alt="Instagram" />
+      <a class="equipe-link" href="sobre.html#equipe"
+        ><span aria-hidden="true">✦</span> Conheça a equipe</a
+      >
+      <a href="https://www.instagram.com/sagradoemitosepe/" target="_blank">
+        <img src="../src/instagram.svg" alt="" />
         Instagram
       </a>
 
       <p>&copy; 2026 Mitologias e Religiões. Todos os direitos reservados.</p>
     </footer>
 
-    <a id="back-to-top" href="#" title="Voltar ao topo">&uarr;</a>
+    <a
+      id="back-to-top"
+      href="#"
+      aria-label="Voltar ao topo"
+      title="Voltar ao topo"
+      >&uarr;</a
+    >
   </body>
 </html>

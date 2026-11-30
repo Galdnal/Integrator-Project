@@ -14,14 +14,21 @@
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/concepts.css" />
-      </head>
+    <script src="../js/site.js" defer></script>
+  </head>
 
   <body>
     <header>
-      <nav>
-        <input type="checkbox" id="menu-check" class="menu-check" />
-        <label for="menu-check" class="menu-toggle">☰</label>
-        <ul>
+      <nav aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          ☰ Menu
+        </button>
+        <ul id="menu-principal">
           <li><a href="home.html">Inicial</a></li>
           <li><a href="conection.html">Conexão</a></li>
           <li>
@@ -37,72 +44,81 @@
 
     <section class="banner">
       <h1>Conceitos</h1>
+      <p>Um vocabulário para ler sobre o sagrado</p>
     </section>
     <main>
-      <div class="timeline-container">
-        <div class="card card-1">
+      <ul class="timeline-container">
+        <li class="card card-1">
+          <span class="conceito-icone" aria-hidden="true">✧</span>
           <h2>Sistema de Crenças</h2>
           <p>
-            Um sistema de crenças e doutrinamento é um conjunto de convicções,
-            valores e visões de mundo que um grupo ou indivíduo aceita.
+            Um sistema de crenças reúne ideias e valores que ajudam uma pessoa
+            ou comunidade a interpretar o mundo.
           </p>
-        </div>
-        <div class="card card-1">
+        </li>
+        <li class="card card-1">
+          <span class="conceito-icone" aria-hidden="true">◈</span>
           <h2>Ritos</h2>
           <p>
-            Rito, é o roteiro ou estrutura de uma cerimônia, (ex: Batismo ou
-            Culto)
+            Um rito marca uma ocasião importante para a comunidade. O batismo,
+            por exemplo, é um rito de iniciação em muitas tradições cristãs.
           </p>
-        </div>
+        </li>
 
-        <div class="card card-2">
+        <li class="card card-2">
+          <span class="conceito-icone" aria-hidden="true">⚖</span>
           <h2>Ética e moralidade</h2>
           <p>
-            Ética e moralidade são um conjunto de regras, normas, valores
-            impostos para orientar o comportamento dos seguintes.
+            Valores e princípios orientam escolhas cotidianas, como cuidar de
+            outra pessoa ou decidir o que é justo.
           </p>
-        </div>
-        <div class="card card-2">
+        </li>
+        <li class="card card-2">
+          <span class="conceito-icone" aria-hidden="true">⌖</span>
           <h2>Símbolos e Lugares Sagrados</h2>
           <p>
-            símbolos e lugares sagrados são gestou ou espaços que ligam a pessoa
-            com o ‘Sagrado’ ou o ‘espiritual’
+            Uma cruz pode expressar a fé cristã. Um templo, uma montanha ou um
+            rio também podem ter significado sagrado para uma comunidade.
           </p>
-        </div>
+        </li>
 
-        <div class="card card-3">
+        <li class="card card-3">
+          <span class="conceito-icone" aria-hidden="true">◎</span>
           <h2>Comunidade e Liderança</h2>
           <p>
-            A Liderança Sagrada se baseia no servir, na escuta ativa e na
-            mediação de conflitos diários. A liderança na comunidade serve para
-            orientar a  fé ou propósitos espirituais orientam moralmente,
-            fortalecem os laços sociais e atuam como modelos vivos dos
-            princípios defendidos por suas crenças
+            Uma comunidade transmite ensinamentos e oferece apoio aos seus
+            membros. Quem exerce a liderança pode orientar celebrações, acolher
+            dúvidas e mediar conflitos.
           </p>
-        </div>
-        <div class="card card-3">
+        </li>
+        <li class="card card-3">
+          <span class="conceito-icone" aria-hidden="true">✴</span>
           <h2>Experiência Espiritual</h2>
           <p>
-            Experiência espiritual é a vivência, sensação, visão ou voz que traz
-            conexão subjetiva com o universo ou algo maior.
+            Uma experiência espiritual é uma vivência à qual a pessoa atribui um
+            sentido sagrado. Ela pode ocorrer na oração, na contemplação ou em
+            uma celebração coletiva.
           </p>
-        </div>
+        </li>
 
-        <div class="card card-4">
+        <li class="card card-4">
+          <span class="conceito-icone" aria-hidden="true">↻</span>
           <h2>Rituais</h2>
           <p>
-            Ritual, é o feito ou realização desse rito, envolve o uso de
-            símbolos, gestos, objetos e vestimenta.
+            Gestos, palavras e objetos dão forma a um ritual. Em uma celebração,
+            acender uma vela pode expressar memória, devoção ou esperança.
           </p>
-        </div>
-        <div class="card card-4">
+        </li>
+        <li class="card card-4">
+          <span class="conceito-icone" aria-hidden="true">❋</span>
           <h2>Orações</h2>
           <p>
-            Oração, são palavras, frases, mantras usados para agradecer, pedir,
-            mediar, ou invocar o divino.
+            Orar é uma forma de expressar gratidão, fazer um pedido ou buscar
+            proximidade com o sagrado. A oração pode ser silenciosa, falada ou
+            cantada.
           </p>
-        </div>
-      </div>
+        </li>
+      </ul>
     </main>
     <footer>
       <h2>mitologias e religiões</h2>
@@ -112,15 +128,22 @@
         mitológico.
       </p>
 
-      <a
-        href="https://www.instagram.com/sagradoemitosepe/"
-        target="_blank">
-        <img src="../src/instagram.svg" alt="Instagram" />
+      <a class="equipe-link" href="sobre.html#equipe"
+        ><span aria-hidden="true">✦</span> Conheça a equipe</a
+      >
+      <a href="https://www.instagram.com/sagradoemitosepe/" target="_blank">
+        <img src="../src/instagram.svg" alt="" />
         Instagram
       </a>
 
       <p>&copy; 2026 Mitologias e Religiões. Todos os direitos reservados.</p>
     </footer>
-    <a id="back-to-top" href="#" title="Voltar ao topo">&uarr;</a>
+    <a
+      id="back-to-top"
+      href="#"
+      aria-label="Voltar ao topo"
+      title="Voltar ao topo"
+      >&uarr;</a
+    >
   </body>
 </html>

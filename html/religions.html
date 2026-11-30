@@ -11,15 +11,22 @@
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/religions.css" />
-      </head>
+    <link rel="stylesheet" href="../css/catalogo.css" />
+    <script src="../js/site.js" defer></script>
+  </head>
 
   <body>
     <header>
-      <nav>
-        <!-- checkbox escondido: marcado = menu aberto -->
-        <input type="checkbox" id="menu-check" class="menu-check" />
-        <label for="menu-check" class="menu-toggle">☰</label>
-        <ul>
+      <nav aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          ☰ Menu
+        </button>
+        <ul id="menu-principal">
           <li><a href="home.html">Inicial</a></li>
 
           <li><a href="conection.html">Conexão</a></li>
@@ -31,7 +38,6 @@
           <li>
             <a class="atual" href="religions.html">Religiões</a>
           </li>
-
 
           <li><a href="epocas.html">Épocas</a></li>
           <li><a href="sobre.html">Proposta</a></li>
@@ -54,85 +60,103 @@
       </p>
     </section>
 
-    <hr class="linha-amarela" />
+    <main class="borda-superior" id="catalogo">
+      <div class="catalogo-topo"><h2>Explore as religiões</h2></div>
+      <ul class="tradicoes">
+        <li>
+          <a class="card" href="cristianismo.html">
+            <img
+              src="../src/catalogo/cristianismo.webp"
+              alt="Pintura de Jesus ensinando a um grupo de pessoas"
+              width="593"
+              height="403"
+            />
+            <div class="greek-text">
+              <h3>Cristianismo</h3>
+              <p>
+                Tradição centrada na vida, morte e ressurreição de Jesus Cristo
+                e na fé em seus ensinamentos.
+              </p>
+            </div>
+          </a>
+        </li>
 
-    <main class="main-content">
-      <h2>Grandes Religiões</h2>
+        <li>
+          <a class="card" href="islamismo.html">
+            <img
+              class="capa-mesquita"
+              src="../src/catalogo/islamismo.webp"
+              alt="Caligrafia no interior de uma mesquita"
+              width="415"
+              height="739"
+            />
+            <div class="greek-text">
+              <h3>Islamismo</h3>
+              <p>
+                Religião monoteísta fundada na mensagem de Maomé e no Alcorão,
+                com raízes na Arábia do século VII.
+              </p>
+            </div>
+          </a>
+        </li>
 
-      <a class="cards" href="cristianismo.html">
-        <img
-          src="../src/CRISTIANISMO IMG.svg"
-          alt="Imagens relacionadas ao Cristianismo"
-        />
-        <div class="greek-text">
-          <h3>Cristianismo</h3>
-          <p>
-            Tradição centrada na vida, morte e ressurreição de Jesus Cristo e na
-            fé em seus ensinamentos.
-          </p>
-        </div>
-      </a>
+        <li>
+          <a class="card" href="hinduismo.html">
+            <img
+              src="../src/catalogo/hinduismo.webp"
+              alt="Silhueta de um templo ao pôr do sol"
+              width="612"
+              height="365"
+            />
+            <div class="greek-text">
+              <h3>Hinduísmo</h3>
+              <p>
+                Conjunto de tradições religiosas originadas no subcontinente
+                indiano, marcado por grande diversidade de crenças e práticas.
+              </p>
+            </div>
+          </a>
+        </li>
 
-      <a class="cards" href="islamismo.html">
-        <img
-          src="../src/ISLAMISMO IMG.svg"
-          alt="Imagens relacionadas ao Islamismo"
-        />
-        <div class="greek-text">
-          <h3>Islamismo</h3>
-          <p>
-            Religião monoteísta fundada na mensagem de Maomé e no Alcorão, com
-            raízes na Arábia do século VII.
-          </p>
-        </div>
-      </a>
+        <li>
+          <a class="card" href="budismo.html">
+            <img
+              src="../src/catalogo/budismo.webp"
+              alt="Estátua de Buda com a mão erguida"
+              width="740"
+              height="414"
+            />
+            <div class="greek-text">
+              <h3>Budismo</h3>
+              <p>
+                Tradição espiritual associada aos ensinamentos de Siddhartha
+                Gautama, o Buda, e ao caminho para superar o sofrimento.
+              </p>
+            </div>
+          </a>
+        </li>
 
-      <a class="cards" href="hinduismo.html">
-        <img
-          src="../src/HINDUISMO IMG.svg"
-          alt="Imagens relacionadas ao Hinduísmo"
-        />
-        <div class="greek-text">
-          <h3>Hinduísmo</h3>
-          <p>
-            Conjunto de tradições religiosas originadas no subcontinente
-            indiano, marcado por grande diversidade de crenças e práticas.
-          </p>
-        </div>
-      </a>
-
-      <a class="cards" href="budismo.html">
-        <img
-          src="../src/BUDISMO IMG.svg"
-          alt="Imagens relacionadas ao Budismo"
-        />
-        <div class="greek-text">
-          <h3>Budismo</h3>
-          <p>
-            Tradição espiritual associada aos ensinamentos de Siddhartha
-            Gautama, o Buda, e ao caminho para superar o sofrimento.
-          </p>
-        </div>
-      </a>
-
-      <a class="cards" href="sikhismo.html">
-        <img
-          src="../src/SIKHISMO IMG.svg"
-          alt="Imagens relacionadas ao Sikhismo"
-        />
-        <div class="greek-text">
-          <h3>Sikhismo</h3>
-          <p>
-            Religião surgida no Punjab, fundada nos ensinamentos dos Gurus e na
-            devoção a um único Deus.
-          </p>
-        </div>
-      </a>
+        <li>
+          <a class="card" href="sikhismo.html">
+            <img
+              src="../src/catalogo/sikhismo.webp"
+              alt="Símbolo khanda sobre as árvores"
+              width="365"
+              height="547"
+            />
+            <div class="greek-text">
+              <h3>Sikhismo</h3>
+              <p>
+                Religião surgida no Punjab, fundada nos ensinamentos dos Gurus e
+                na devoção a um único Deus.
+              </p>
+            </div>
+          </a>
+        </li>
+      </ul>
     </main>
 
-    <hr class="linha-amarela" />
-
-    <section class="overview">
+    <section class="borda-superior overview">
       <p>
         <span>RELIGIÕES E SUA IMPORTÂNCIA CULTURAL</span><br />
         As grandes religiões mundiais influenciaram profundamente a arte, a
@@ -150,16 +174,23 @@
         mitológico.
       </p>
 
-      <a
-        href="https://www.instagram.com/sagradoemitosepe/"
-        target="_blank">
-        <img src="../src/instagram.svg" alt="Instagram" />
+      <a class="equipe-link" href="sobre.html#equipe"
+        ><span aria-hidden="true">✦</span> Conheça a equipe</a
+      >
+      <a href="https://www.instagram.com/sagradoemitosepe/" target="_blank">
+        <img src="../src/instagram.svg" alt="" />
         Instagram
       </a>
 
       <p>&copy; 2026 Mitologias e Religiões. Todos os direitos reservados.</p>
     </footer>
 
-    <a id="back-to-top" href="#" title="Voltar ao topo">&uarr;</a>
+    <a
+      id="back-to-top"
+      href="#"
+      aria-label="Voltar ao topo"
+      title="Voltar ao topo"
+      >&uarr;</a
+    >
   </body>
 </html>

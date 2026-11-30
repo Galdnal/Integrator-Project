@@ -14,15 +14,21 @@
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/sobre.css" />
+    <script src="../js/site.js" defer></script>
   </head>
 
   <body>
     <header>
-      <nav>
-        <!-- checkbox escondido: marcado = menu aberto -->
-        <input type="checkbox" id="menu-check" class="menu-check" />
-        <label for="menu-check" class="menu-toggle">☰</label>
-        <ul>
+      <nav aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          ☰ Menu
+        </button>
+        <ul id="menu-principal">
           <li><a href="home.html">Inicial</a></li>
           <li><a href="conection.html">Conexão</a></li>
           <li><a href="concepts.html">Conceitos</a></li>
@@ -39,22 +45,62 @@
     </section>
 
     <main>
-      <!-- Textos a serem escritos por Philip e Júlia. -->
       <section class="proposta-conteudo">
-        <h2>Sobre o projeto</h2>
-      <p>O site Mitologias & Religião tem como objetivo compartilhar conhecimentos sobre mitologias e religiões de
-        diferentes partes do mundo, apresentando suas histórias, crenças, personagens e tradições de forma simples e
-        acessível.</p>
-      <p>
-        Desenvolvido pelos alunos do 1º info3, o projeto busca informar os leitores por meio de textos curtos e
-        objetivos, destacando os acontecimentos e conceitos mais importantes de cada tema. A proposta é facilitar a
-        compreensão dos assuntos, despertando a curiosidade e incentivando o interesse pela história e pela cultura.</p>
-      <h2>Nossos integrantes</h2>
-      <p>
-        Nosso grupo é formado por seis alunos: Júlia, Livia, Philip, Ryan, Guilherme e Richard. Juntos,
-        somos responsáveis pelas pesquisas, criação dos conteúdos, design e programação do site, contribuindo com nossas
-        habilidades para desenvolver um projeto educativo e informativo.
-      </p>
+        <h2>Por que estudar o sagrado?</h2>
+        <p>
+          Como uma história atravessa gerações? O que faz de um lugar um espaço
+          sagrado? Nosso projeto, desenvolvido pela turma do 1º info3, convida
+          você a investigar essas perguntas por meio de narrativas, imagens e
+          práticas de diferentes povos.
+        </p>
+        <h2>Um percurso pelo site</h2>
+        <ol class="percurso">
+          <li>
+            Comece em <a href="concepts.html">Conceitos</a> para distinguir
+            crenças, símbolos e ritos.
+          </li>
+          <li>
+            Escolha uma tradição em <a href="mythologies.html">Mitologias</a> e
+            observe como o território aparece em suas histórias.
+          </li>
+          <li>
+            Consulte a <a href="epocas.html">linha do tempo</a> para situar o
+            que leu e compare com outra tradição.
+          </li>
+        </ol>
+      </section>
+      <section class="proposta-conteudo" id="equipe">
+        <h2>Nossa equipe</h2>
+        <p>
+          Dividimos o trabalho de pesquisa, redação, design e programação entre
+          seis estudantes da turma.
+        </p>
+        <ul class="integrantes">
+          <li>
+            <strong>Júlia</strong><span>Identidade visual e tipografia</span>
+          </li>
+          <li>
+            <strong>Livia</strong
+            ><span>Pesquisa de conceitos e programação</span>
+          </li>
+          <li>
+            <strong>Philip</strong
+            ><span>Pesquisa sobre mitologias e programação</span>
+          </li>
+          <li>
+            <strong>Ryan N.</strong
+            ><span>Pesquisa sobre religiões e design</span>
+          </li>
+          <li>
+            <strong>Guilherme</strong
+            ><span>Planejamento, conteúdo e programação</span>
+          </li>
+          <li>
+            <strong>Richard</strong
+            ><span>Administração do GitHub e programação</span>
+          </li>
+        </ul>
+      </section>
     </main>
 
     <footer>
@@ -65,13 +111,22 @@
         mitológico.
       </p>
 
+      <a class="equipe-link" href="sobre.html#equipe"
+        ><span aria-hidden="true">✦</span> Conheça a equipe</a
+      >
       <a href="https://www.instagram.com/sagradoemitosepe/" target="_blank">
-        <img src="../src/instagram.svg" alt="Instagram" />
+        <img src="../src/instagram.svg" alt="" />
         Instagram
       </a>
 
       <p>&copy; 2026 Mitologias e Religiões. Todos os direitos reservados.</p>
     </footer>
-    <a id="back-to-top" href="#" title="Voltar ao topo">&uarr;</a>
+    <a
+      id="back-to-top"
+      href="#"
+      aria-label="Voltar ao topo"
+      title="Voltar ao topo"
+      >&uarr;</a
+    >
   </body>
 </html>

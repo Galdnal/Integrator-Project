@@ -14,15 +14,21 @@
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/conection.css" />
-      </head>
+    <script src="../js/site.js" defer></script>
+  </head>
 
   <body>
     <header>
-      <nav>
-        <!-- checkbox escondido: marcado = menu aberto -->
-        <input type="checkbox" id="menu-check" class="menu-check" />
-        <label for="menu-check" class="menu-toggle">☰</label>
-        <ul>
+      <nav aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          ☰ Menu
+        </button>
+        <ul id="menu-principal">
           <li><a href="home.html">Inicial</a></li>
           <li>
             <a class="atual" href="conection.html">Conexão</a>
@@ -39,38 +45,53 @@
     <section class="banner">
       <h1>Conexão</h1>
     </section>
-    <main>
-      <div class="conection-content">
-        <div class="card-mitology-base">
-          <p>
-            A mitologia fornece as narrativas, os deuses e os símbolos que formam
-            a base das crenças de uma religião.
-          </p>
-        </div>
-        <hr class="linha-amarela" />
-        <div class="card--religion-practice">
-          <p>
-            Em contrapartida, a religião vai além das histórias ao exigir rituais,
-            dogmas, templos e devoção prática. Pode-se dizer que a mitologia é a
-            história sagrada, e a religião é a vivência dessa história
-          </p>
-        </div>
-        <hr class="linha-amarela" />
-        <div class="card--connection">
-          <p>
-            A mitologia está intimamente ligada à religião, funcionando muitas
-            vezes como a base narrativa dos ritos e escrituras.
-          </p>
-        </div>
-        <div class="card--comparison">
-          <p>
-            Enquanto algumas mitologias pertencem a sociedades antigas cujos
-            cultos foram extintos (como a grega, romana ou egípcia), outras
-            permanecem como parte viva da fé de milhões de pessoas, como as
-            mitologias cristã, judaica, islâmica e hindu.
-          </p>
-        </div>
-      </div>
+    <main class="conection-content">
+      <section aria-labelledby="narrativa-pratica">
+        <h2 id="narrativa-pratica">Da narrativa à prática</h2>
+        <p class="introducao">
+          A mitologia fornece as narrativas, os deuses e os símbolos que formam
+          a base das crenças de uma religião.
+        </p>
+        <p class="introducao">
+          Em contrapartida, a religião vai além das histórias ao exigir rituais,
+          dogmas, templos e devoção prática. Pode-se dizer que a mitologia é a
+          história sagrada, e a religião é a vivência dessa história.
+        </p>
+        <figure class="exemplo">
+          <img
+            src="../src/catalogo/cristianismo.webp"
+            width="593"
+            height="403"
+            alt="Na pintura, Jesus ergue uma das mãos enquanto um grupo sentado ao ar livre o escuta."
+          />
+          <figcaption>
+            <h3>Uma cena de ensino</h3>
+            <p>
+              A pintura representa Jesus falando a um grupo. O gesto de quem
+              ensina e os olhares de quem escuta ajudam a perceber como uma
+              história circula entre pessoas.
+            </p>
+            <details open>
+              <summary>Como essa história é vivida?</summary>
+              <p>
+                Em muitas comunidades cristãs, as pessoas se reúnem para ler uma
+                passagem dos Evangelhos em voz alta. A cena narrada no texto
+                volta a ser ouvida e discutida por outro grupo, em outro tempo.
+              </p>
+            </details>
+          </figcaption>
+        </figure>
+        <p class="conclusao">
+          A mitologia está intimamente ligada à religião, funcionando muitas
+          vezes como a base narrativa dos ritos e escrituras.
+        </p>
+        <p class="conclusao">
+          Enquanto algumas mitologias pertencem a sociedades antigas cujos
+          cultos foram extintos (como a grega, romana ou egípcia), outras
+          permanecem como parte viva da fé de milhões de pessoas, como as
+          mitologias cristã, judaica, islâmica e hindu.
+        </p>
+      </section>
     </main>
     <footer>
       <h2>mitologias e religiões</h2>
@@ -80,15 +101,22 @@
         mitológico.
       </p>
 
-      <a
-        href="https://www.instagram.com/sagradoemitosepe/"
-        target="_blank">
-        <img src="../src/instagram.svg" alt="Instagram" />
+      <a class="equipe-link" href="sobre.html#equipe"
+        ><span aria-hidden="true">✦</span> Conheça a equipe</a
+      >
+      <a href="https://www.instagram.com/sagradoemitosepe/" target="_blank">
+        <img src="../src/instagram.svg" alt="" />
         Instagram
       </a>
 
       <p>&copy; 2026 Mitologias e Religiões. Todos os direitos reservados.</p>
     </footer>
-    <a id="back-to-top" href="#" title="Voltar ao topo">&uarr;</a>
+    <a
+      id="back-to-top"
+      href="#"
+      aria-label="Voltar ao topo"
+      title="Voltar ao topo"
+      >&uarr;</a
+    >
   </body>
 </html>

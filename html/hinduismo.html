@@ -12,16 +12,21 @@
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/religions.css" />
 
-      </head>
+    <script src="../js/site.js" defer></script>
+  </head>
 
   <body>
-
     <header>
-      <nav>
-        <!-- checkbox escondido: marcado = menu aberto -->
-        <input type="checkbox" id="menu-check" class="menu-check" />
-        <label for="menu-check" class="menu-toggle">☰</label>
-        <ul>
+      <nav aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          ☰ Menu
+        </button>
+        <ul id="menu-principal">
           <li><a href="home.html">Inicial</a></li>
 
           <li><a href="conection.html">Conexão</a></li>
@@ -31,11 +36,8 @@
           <li><a href="mythologies.html">Mitologias</a></li>
 
           <li>
-            <a class="atual" href="religions.html">
-              Religiões
-            </a>
+            <a class="atual" href="religions.html"> Religiões </a>
           </li>
-
 
           <li><a href="epocas.html">Épocas</a></li>
           <li><a href="sobre.html">Proposta</a></li>
@@ -51,9 +53,7 @@
       <a href="religions.html">&larr; Voltar para Religiões</a>
     </p>
 
-    <hr class="linha-amarela" />
-
-    <main>
+    <main class="borda-superior">
       <section class="hinduismo-text">
         <h3>O Hinduísmo</h3>
 
@@ -66,9 +66,9 @@
       </section>
 
       <div class="hinduismo-images">
-        <img src="../src/HINDUISMO IMG.svg" alt="Imagem do Hinduísmo" />
-        <img src="../src/HINDUISMO IMG 2.svg" alt="Imagem do Hinduísmo 2" />
-        <img src="../src/HINDUISMO IMG 3.svg" alt="Imagem do Hinduísmo 3" />
+        <img src="../src/hinduismo-img.svg" alt="Imagem do Hinduísmo" />
+        <img src="../src/hinduismo-img-2.svg" alt="Imagem do Hinduísmo 2" />
+        <img src="../src/hinduismo-img-3.svg" alt="Imagem do Hinduísmo 3" />
       </div>
 
       <section class="hinduismo-text">
@@ -107,9 +107,7 @@
       </section>
     </main>
 
-    <hr class="linha-amarela" />
-
-    <footer>
+    <footer class="borda-superior">
       <h2>Mitologias e Religiões</h2>
 
       <p>
@@ -117,15 +115,23 @@
         mitológico.
       </p>
 
-      <a
+      <a class="equipe-link" href="sobre.html#equipe"
+        ><span aria-hidden="true">✦</span> Conheça a equipe</a
+      >
       <a href="https://www.instagram.com/sagradoemitosepe/" target="_blank">
-        <img src="../src/instagram.svg" alt="Instagram" />
+        <img src="../src/instagram.svg" alt="" />
         Instagram
       </a>
 
       <p>&copy; 2026 Mitologias e Religiões. Todos os direitos reservados.</p>
     </footer>
 
-    <a id="back-to-top" href="#" title="Voltar ao topo">&uarr;</a>
+    <a
+      id="back-to-top"
+      href="#"
+      aria-label="Voltar ao topo"
+      title="Voltar ao topo"
+      >&uarr;</a
+    >
   </body>
 </html>

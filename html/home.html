@@ -12,14 +12,20 @@
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/home.css" />
+    <script src="../js/site.js" defer></script>
   </head>
   <body>
     <header>
-      <nav>
-        <!-- checkbox escondido: marcado = menu aberto -->
-        <input type="checkbox" id="menu-check" class="menu-check" />
-        <label for="menu-check" class="menu-toggle">☰</label>
-        <ul>
+      <nav aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          ☰ Menu
+        </button>
+        <ul id="menu-principal">
           <li>
             <a class="atual" href="home.html">Inicial</a>
           </li>
@@ -33,33 +39,47 @@
       </nav>
     </header>
     <section class="banner">
-      <h1>MITOLOGIAS &amp; RELIGIÕES</h1>
+      <h1>Mitologias &amp; Religiões</h1>
+      <p>
+        Explore como diferentes povos contam a origem do mundo e dão sentido ao
+        sagrado.
+      </p>
     </section>
     <main>
       <h2 class="section-title">Explore o projeto</h2>
-      <div class="btn"><a href="sobre.html">sobre nós</a> </div>      
-      <section class="cards">
-        <div class="card">
-          <a href="conection.html"></a><img src="../src/Union.png" alt="Ilustração da conexão" />
-          <h3>Conexão</h3>
-        </div>
-        <div class="card">
-          <a href="concepts.html"></a><img src="../src/Rectangle 5.svg" alt="Ilustração de conceitos" />
-          <h3>Conceitos</h3>
-        </div>
-        <div class="card">
-          <a href="mythologies.html"></a><img src="../src/Rectangle 6.svg" alt="Ilustração de mitologias" />
-          <h3>Mitologias</h3>
-        </div>
-        <div class="card">
-          <a href="religions.html"></a><img src="../src/Rectangle 9.svg" alt="Ilustração de religiões" />
-          <h3>Religiões</h3>
-        </div>
-        <div class="card">
-          <a href="epocas.html"></a><img src="../src/Época.svg" alt="Ilustração de épocas" />
-          <h3>Épocas</h3>
-        </div>
-      </section>
+      <a class="btn" href="sobre.html">Conheça o projeto</a>
+      <ul class="cards">
+        <li class="card">
+          <a href="conection.html"
+            ><img src="../src/Union.png" alt="" />
+            <h3>Conexão</h3></a
+          >
+        </li>
+        <li class="card">
+          <a href="concepts.html"
+            ><img src="../src/rectangle-5.svg" alt="" />
+            <h3>Conceitos</h3></a
+          >
+        </li>
+        <li class="card">
+          <a href="mythologies.html"
+            ><img src="../src/rectangle-6.svg" alt="" />
+            <h3>Mitologias</h3></a
+          >
+        </li>
+        <li class="card">
+          <a href="religions.html"
+            ><img src="../src/rectangle-9.svg" alt="" />
+            <h3>Religiões</h3></a
+          >
+        </li>
+        <li class="card">
+          <a href="epocas.html"
+            ><img src="../src/Época.svg" alt="" />
+            <h3>Épocas</h3></a
+          >
+        </li>
+      </ul>
     </main>
     <footer>
       <h2>Mitologias e Religiões</h2>
@@ -67,14 +87,21 @@
         Conhecimento, cultura e curiosidades sobre o universo sagrado e
         mitológico.
       </p>
-    <a
-  href="https://www.instagram.com/sagradoemitosepe/"
-  target="_blank">
-  <img src="../src/instagram.svg" alt="" />
-  Instagram
-</a>
+      <a class="equipe-link" href="sobre.html#equipe"
+        ><span aria-hidden="true">✦</span> Conheça a equipe</a
+      >
+      <a href="https://www.instagram.com/sagradoemitosepe/" target="_blank">
+        <img src="../src/instagram.svg" alt="" />
+        Instagram
+      </a>
       <p>&copy; 2026 Mitologias e Religiões. Todos os direitos reservados.</p>
     </footer>
-    <a id="back-to-top" href="#" title="Voltar ao topo">&uarr;</a>
+    <a
+      id="back-to-top"
+      href="#"
+      aria-label="Voltar ao topo"
+      title="Voltar ao topo"
+      >&uarr;</a
+    >
   </body>
 </html>

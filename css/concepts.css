@@ -13,21 +13,64 @@
   border-radius: 20px;
   text-align: center;
   color: white;
-   transition:all 0.3s ease;
+  transition: all 0.3s ease;
 }
 
-.card:hover { transform: translateY(-5px); }
-.card h2 { font-size: 18px; margin-bottom: 10px; }
-.card p { font-size: 16px; line-height: 1.5; }
+.card:hover {
+  transform: translateY(-5px);
+}
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.card p {
+  font-size: 16px;
+  line-height: 1.5;
+}
 
-/* Cards claros usam texto escuro para garantir contraste */
-.card-1 { background-color: #aa8171; color: var(--marrom-escuro); }
-.card-2 { background-color: #6a4433; }
-.card-3 { background-color: #b5a098; color: var(--marrom-escuro); }
-.card-4 { background-color: #42322d; }
+.card-1 {
+  background-color: #aa8171;
+  color: var(--marrom-escuro);
+}
+.card-2 {
+  background-color: #6a4433;
+}
+.card-3 {
+  background-color: #b5a098;
+  color: var(--marrom-escuro);
+}
+.card-4 {
+  background-color: #42322d;
+}
 
 @media (max-width: 600px) {
-  .timeline-container { gap: 15px; padding: 20px 0; }
-  .card { padding: 12px; }
-  .card h2 { font-size: 18px; }
+  .timeline-container {
+    gap: 15px;
+    padding: 20px 0;
+  }
+  .card {
+    padding: 12px;
+  }
+  .card h2 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .timeline-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.conceito-icone {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 12px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font:
+    26px Georgia,
+    serif;
 }

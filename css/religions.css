@@ -1,24 +1,13 @@
-main h2 { text-align: center; font-size: 30px; margin: 10px 0; }
-
-.voltar-mitologias { text-align: center; margin-top: 15px; }
-
-.cards {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
+main h2 {
+  text-align: center;
+  font-size: 30px;
   margin: 10px 0;
-  padding: 20px 40px;
-  background-color: var(--marrom-card);
-   transition:all 0.3s ease;
 }
 
-.cards:hover { transform: translateY(-4px); }
-.cards img { width: 170px; height: 230px; object-fit: cover; }
-
-.greek-text { flex: 1; text-align: center; }
-.greek-text h3 { font-size: 22px; color: var(--marrom-medio); margin-bottom: 15px; }
-.greek-text p { font-size: 17px; line-height: 1.4; color: var(--creme); }
+.voltar-mitologias {
+  text-align: center;
+  margin-top: 15px;
+}
 
 .cristianismo-text,
 .islamismo-text,
@@ -31,29 +20,47 @@ main h2 { text-align: center; font-size: 30px; margin: 10px 0; }
   color: #ede8d0;
 }
 
-.cristianismo-text { background-color: #636244; }
-.islamismo-text { background-color: #651804; }
-.hinduismo-text { background-color: #8d3d0c; }
+.cristianismo-text {
+  background-color: #636244;
+}
+.islamismo-text {
+  background-color: #651804;
+}
+.hinduismo-text {
+  background-color: #8d3d0c;
+}
 .budismo-text,
-.sikhismo-text { background-color: #db9e50; }
+.sikhismo-text {
+  background-color: #db9e50;
+  color: #342112;
+}
 
 .cristianismo-text h3,
 .islamismo-text h3,
 .hinduismo-text h3,
 .budismo-text h3,
-.sikhismo-text h3 { font-size: 40px; padding: 15px 0; }
+.sikhismo-text h3 {
+  font-size: 40px;
+  padding: 15px 0;
+}
 
 .cristianismo-text h4,
 .islamismo-text h4,
 .hinduismo-text h4,
 .budismo-text h4,
-.sikhismo-text h4 { font-size: 22px; padding: 15px 0; }
+.sikhismo-text h4 {
+  font-size: 22px;
+  padding: 15px 0;
+}
 
 .cristianismo-text p,
 .islamismo-text p,
 .hinduismo-text p,
 .budismo-text p,
-.sikhismo-text p { font-size: 16px; line-height: 1.5; }
+.sikhismo-text p {
+  font-size: 16px;
+  line-height: 1.5;
+}
 
 .cristianismo-images,
 .islamismo-images,
@@ -71,20 +78,42 @@ main h2 { text-align: center; font-size: 30px; margin: 10px 0; }
 .islamismo-images img,
 .hinduismo-images img,
 .budismo-images img,
-.sikhismo-images img { width: 100%; height: 100%; object-fit: cover; }
+.sikhismo-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 
 @media (max-width: 600px) {
-  .cards { flex-direction: column; padding: 15px 20px; }
-
   .cristianismo-images,
   .islamismo-images,
   .hinduismo-images,
   .budismo-images,
-  .sikhismo-images { grid-template-columns: 1fr; gap: 20px; padding: 0 15px; }
+  .sikhismo-images {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 15px;
+  }
 }
 
-.overview { text-align: center; padding: 10px 30px; }
-.overview h2 { font-size: 28px; padding: 5px; }
-.overview p { max-width: 850px; margin: auto; font-size: 17px; line-height: 1.4; }
+.overview {
+  text-align: center;
+  padding: 10px 30px;
+}
+.overview h2 {
+  font-size: 28px;
+  padding: 5px;
+}
+.overview p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 17px;
+  line-height: 1.4;
+}
 
-.linha-amarela { width: 100%; height: 2px; margin: 5px auto; background-color: var(--amarelo-linha); }
+.linha-amarela {
+  width: 100%;
+  height: 2px;
+  margin: 5px auto;
+  background-color: var(--amarelo-linha);
+}

@@ -16,16 +16,21 @@
     <link rel="stylesheet" href="../css/tema-iorubas.css" />
     <link rel="stylesheet" href="../css/mythologies.css" />
 
-      </head>
+    <script src="../js/site.js" defer></script>
+  </head>
 
   <body>
-
     <header>
-      <nav>
-        <!-- checkbox escondido: marcado = menu aberto -->
-        <input type="checkbox" id="menu-check" class="menu-check" />
-        <label for="menu-check" class="menu-toggle">☰</label>
-        <ul>
+      <nav aria-label="Navegação principal">
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          ☰ Menu
+        </button>
+        <ul id="menu-principal">
           <li><a href="home.html">Inicial</a></li>
           <li><a href="conection.html">Conexão</a></li>
           <li><a href="concepts.html">Conceitos</a></li>
@@ -39,7 +44,7 @@
       </nav>
     </header>
 
-        <section class="banner">
+    <section class="banner">
       <h1>Povos Iorubás</h1>
     </section>
 
@@ -50,7 +55,7 @@
     <main>
       <section>
         <div class="texto maia" style="background-color: var(--marrom-card)">
-          <img src="../src/Rectangle 118.svg" alt="ioruba" />
+          <img src="../src/rectangle-118.svg" alt="ioruba" />
 
           <div class="maia-text">
             <h3>Povos Iorubás — África Ocidental</h3>
@@ -156,16 +161,23 @@
         mitológico.
       </p>
 
-      <a
-        href="https://www.instagram.com/sagradoemitosepe/"
-        target="_blank">
-        <img src="../src/instagram.svg" alt="Instagram" />
+      <a class="equipe-link" href="sobre.html#equipe"
+        ><span aria-hidden="true">✦</span> Conheça a equipe</a
+      >
+      <a href="https://www.instagram.com/sagradoemitosepe/" target="_blank">
+        <img src="../src/instagram.svg" alt="" />
         Instagram
       </a>
 
       <p>&copy; 2026 Mitologias e Religiões. Todos os direitos reservados.</p>
     </footer>
 
-    <a id="back-to-top" href="#" title="Voltar ao topo">&uarr;</a>
+    <a
+      id="back-to-top"
+      href="#"
+      aria-label="Voltar ao topo"
+      title="Voltar ao topo"
+      >&uarr;</a
+    >
   </body>
 </html>
