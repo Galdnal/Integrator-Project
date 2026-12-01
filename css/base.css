@@ -72,19 +72,6 @@ header nav a.atual {
 .menu-toggle {
   display: none;
 }
-
-.divText{
-  max-width: 900px;
-  margin: 40px auto;
-  padding: 40px;
-  border-radius: 20px;
-  background-color: var(--creme);
-  color: var(--marrom-escuro);
-  text-align: center;
-  font-size: 18px;
-  line-height: 1.6;
-  box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
-}
   
 .banner {
   padding: 120px 20px 70px;
